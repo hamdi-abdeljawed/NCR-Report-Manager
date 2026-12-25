@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'self'">
+<meta name="theme-color" content="#0b1220">
+<title>NCR Studio · EMDEP</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/theme.js"></script>
+</head>
+<body>
+<aside class="sidebar" id="sidebar"></aside>
+<div class="content">
+  <header class="topbar" id="topbar"></header>
+  <main id="view"></main>
+  <footer class="credit">Developed by Technical Support Department with love <span class="heart">&#10084;</span></footer>
+</div>
+<div class="dropveil" id="dropveil"><div><b>Drop your reports</b><span>.xlsx NCR files or a .json backup</span></div></div>
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<dialog id="dialog"></dialog>
+<input type="file" id="filepick" accept=".xlsx,.json" multiple hidden>
+<input type="file" id="photopick" accept="image/*" multiple hidden>
+<datalist id="projects"></datalist>
+<script src="vendor/exceljs.min.js"></script>
+<script src="js/template.js"></script>
+<script src="js/excel.js"></script>
+<script src="js/store.js"></script>
+<script src="js/annotate.js"></script>
+<script src="js/pdf.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
